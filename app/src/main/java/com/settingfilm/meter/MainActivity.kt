@@ -295,7 +295,7 @@ private fun Compensation(value: Double, onChange: (Double) -> Unit) {
             onValueChange = { onChange(Math.round(it * 3) / 3.0) },
             valueRange = -3f..3f,
             steps = 17,
-            colors = SliderDefaults.colors(thumbColor = Paper, activeTrackColor = Muted, inactiveTrackColor = Muted.copy(alpha = 0.4f)),
+            colors = SliderDefaults.colors(thumbColor = Paper, activeTrackColor = Muted, inactiveTrackColor = Muted.copy(alpha = 0.4f), activeTickColor = Ink, inactiveTickColor = Paper.copy(alpha = 0.35f)),
             modifier = Modifier.semantics { contentDescription = "Exposure compensation in stops" },
         )
     }
@@ -378,7 +378,7 @@ private fun CalibrationDialog(current: Double, onDismiss: () -> Unit, onSave: (D
                 Slider(
                     value = value.toFloat(), onValueChange = { value = Math.round(it * 3) / 3.0 },
                     valueRange = -2f..2f, steps = 11,
-                    colors = SliderDefaults.colors(thumbColor = Paper, activeTrackColor = Muted, inactiveTrackColor = Muted.copy(alpha = 0.4f)),
+                    colors = SliderDefaults.colors(thumbColor = Paper, activeTrackColor = Muted, inactiveTrackColor = Muted.copy(alpha = 0.4f), activeTickColor = Ink, inactiveTickColor = Paper.copy(alpha = 0.35f)),
                 )
             }
         },
